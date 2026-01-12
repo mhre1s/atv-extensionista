@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be Healthy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2ecc71;
+            --secondary: #27ae60;
+            --accent: #e67e22;
+            --dark: #2c3e50;
+            --light: #f4f7f6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--secondary);
+            font-weight: 600;
+        }
+
+        .content-box {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .content-box p {
+            margin-bottom: 15px;
+            color: #555;
+            text-align: justify;
+        }
+
+        .highlight-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .highlight-list li {
+            background: #eafaf1;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .highlight-list li::before {
+            content: "✓";
+            color: var(--secondary);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .calc-container {
+            background: #f9f9f9;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid var(--primary);
+        }
+
+        .input-group {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: var(--secondary);
+        }
+
+        #result {
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 5px;
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .highlight-list {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Be Healthy</h1>
+        <p>Promovendo o ODS 3 da ONU: Saúde de qualidade para todos.</p>
+    </header>
+
+    <div class="container">
+
+        <section class="content-box">
+            <h2 class="section-title">O Poder da Mudança</h2>
+            <p>
+                Adotar um estilo de vida saudável vai muito além da estética ou de números na balança. Trata-se de dar
+                ao seu corpo e à sua mente as ferramentas necessárias para funcionar em seu potencial máximo. O
+                sedentarismo e a má alimentação são silenciosos, mas seus impactos na longevidade e na disposição diária
+                são profundos.
+            </p>
+            <p>
+                Ao escolher se movimentar e se alimentar melhor, você não está apenas "evitando doenças", você está
+                investindo em:
+            </p>
+            <ul class="highlight-list">
+                <li style="display: flex; gap: 10px;"><strong>Saúde Mental:</strong> Redução de sintomas de ansiedade e
+                    depressão.</li>
+                <li style="display: flex; gap: 10px;"><strong>Energia:</strong> Melhora imediata na disposição para o
+                    trabalho e lazer.</li>
+                <li style="display: flex; gap: 10px;"><strong>Imunidade:</strong> Um corpo ativo combate infecções com
+                    mais eficiência.</li>
+                <li style="display: flex; gap: 10px;"><strong>Qualidade do Sono:</strong> Dormir melhor regula hormônios
+                    vitais.</li>
+                <li style="display: flex; gap: 10px;"><strong>Longevidade:</strong> Mais anos de vida com autonomia e
+                    independência.</li>
+                <li style="display: flex; gap: 10px;"><strong>Foco:</strong> A atividade física aumenta a oxigenação
+                    cerebral e a concentração.</li>
+            </ul>
+            <p>
+                O <strong>ODS 3 da ONU</strong> nos lembra que a saúde é um direito universal, mas a manutenção dela é
+                uma escolha diária. Pequenas trocas, como preferir alimentos naturais e caminhar 20 minutos por dia, já
+                são suficientes para tirar você do grupo de risco.
+            </p>
+        </section>
+
+        <section class="calc-container" id="calculadora">
+            <h2 class="section-title" style="text-align: left;">Sua Saúde em Números</h2>
+            <p style="margin-bottom: 20px;">Use nossa calculadora de IMC para ter um ponto de partida sobre sua condição
+                física atual.</p>
+
+            <div class="input-group">
+                <input type="number" id="peso" placeholder="Peso (kg) ex: 70">
+                <input type="number" id="altura" placeholder="Altura (m) ex: 1.75">
+                <button onclick="calcular()">Calcular IMC</button>
+            </div>
+
+            <div id="result"></div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Projeto Extensionista Universitário | Foco em ODS 3: Be Healthy</p>
+        <p><em>"Garantir uma vida saudável e promover o bem-estar para todos, em todas as idades."</em></p>
+    </footer>
+
+    <script>
+        function calcular() {
+                let pesoRaw = document.getElementById('peso').value.replace(',', '.');
+                let alturaRaw = document.getElementById('altura').value.replace(',', '.');
+
+                const peso = parseFloat(pesoRaw);
+                const altura = parseFloat(alturaRaw);
+                const resDiv = document.getElementById('result');
+
+                if (!peso || !altura || altura <= 0) {
+                    alert("Por favor, insira valores válidos. Exemplo: Peso: 70 | Altura: 1.75");
+                    return;
+                }
+
+                const imc = (peso / (altura * altura)).toFixed(1);
+
+                resDiv.style.display = 'block';
+
+                let status = "";
+                let conselho = "";
+                let cor = "";
+
+                if (imc < 18.5) {
+                    status = "Abaixo do peso";
+                    conselho = "Atenção! Procure um nutricionista para um plano de fortalecimento saudável.";
+                    cor = "#3498db";
+                } else if (imc < 25) {
+                    status = "Peso Normal (Ideal)";
+                    conselho = "Parabéns! Você está no caminho certo. Continue mantendo seus hábitos saudáveis!";
+                    cor = "#2ecc71";
+                } else if (imc < 30) {
+                    status = "Sobrepeso";
+                    conselho = "Sinal de alerta: Que tal aumentar a frequência das suas caminhadas e reduzir o consumo de processados?";
+                    cor = "#f1c40f";
+                } else {
+                    status = "Obesidade";
+                    conselho = "Sua saúde merece atenção especial. Procure orientação profissional para iniciar uma mudança segura.";
+                    cor = "#e74c3c";
+                }
+
+                resDiv.style.backgroundColor = cor;
+                resDiv.style.color = (cor === "#f1c40f") ? "#000" : "#fff";
+                resDiv.innerHTML = `<h3>Seu IMC é: ${imc}</h3><strong>Classificação: ${status}</strong><p>${conselho}</p>`;
+            }
+
+    </script>
+</body>
+
+</html>
